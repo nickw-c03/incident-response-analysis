@@ -4,8 +4,8 @@
 
 A case study in incident analysis and security planning. A self-replicating **Trojan worm exploited a zero-day Windows vulnerability** at a multi-location auto dealership group. It flooded the network, crashed servers and workstations at random, and cost about **40 IT hours per location** to clean up. Our team assessed the breach, quantified the risk and cost, and recommended controls to stop it from happening again.
 
-📄 **Report:** [`Fortune_Automotive_Security_Breach_Report.pdf`](Fortune_Automotive_Security_Breach_Report.pdf)
-📊 **Slides:** [`Fortune_Automotive_Security_Breach_Presentation.pdf`](Fortune_Automotive_Security_Breach_Presentation.pdf)
+- **Report:** [`Fortune_Automotive_Security_Breach_Report.pdf`](Fortune_Automotive_Security_Breach_Report.pdf)
+- **Slides:** [`Fortune_Automotive_Security_Breach_Presentation.pdf`](Fortune_Automotive_Security_Breach_Presentation.pdf)
 
 ---
 
